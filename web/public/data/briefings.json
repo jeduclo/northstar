@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-27T22:29:39.719Z",
+ "generated_at": "2026-12-01T04:27:11.691Z",
  "generated_by": "rules",
- "data_as_of": "2026-11-27T22:29:27+00:00",
+ "data_as_of": "2026-12-01T04:26:56+00:00",
  "executive_summary": "Leading indicators place Canada in the mid cycle and the U.S. in the mid cycle. Inflation: supply-driven (energy). Headline CPI is 3.1% (Oct 2026). Policy: wide divergence between the Bank of Canada and the Fed. Recession risk: low near-term risk. Top risk: energy price shock.",
  "personas": {
   "household": {
@@ -28,33 +28,53 @@
  "sectors": [
   {
    "market": "CA",
+   "sector": "Financials",
+   "ticker": "XFN.TO",
+   "call": "Overweight",
+   "score": 1,
+   "momentum3m": 1,
+   "momentum6m": 2,
+   "rationale": "Cycle-neutral in the mid cycle; beating its benchmark over 3 and 6 months."
+  },
+  {
+   "market": "CA",
    "sector": "Tech",
    "ticker": "XIT.TO",
    "call": "Overweight",
-   "score": 2,
-   "momentum3m": 8.2,
-   "momentum6m": 8.1,
-   "rationale": "Historically favoured in the mid cycle; beating its benchmark over 3 and 6 months."
+   "score": 1,
+   "momentum3m": 0.5,
+   "momentum6m": -0.2,
+   "rationale": "Historically favoured in the mid cycle; mixed relative momentum."
   },
   {
    "market": "CA",
    "sector": "Energy",
    "ticker": "XEG.TO",
-   "call": "Overweight",
-   "score": 1,
-   "momentum3m": 11.7,
-   "momentum6m": 7.7,
-   "rationale": "Cycle-neutral in the mid cycle; beating its benchmark over 3 and 6 months."
+   "call": "Market weight",
+   "score": 0,
+   "momentum3m": -0.6,
+   "momentum6m": 3,
+   "rationale": "Cycle-neutral in the mid cycle; mixed relative momentum."
   },
   {
    "market": "CA",
-   "sector": "Financials",
-   "ticker": "XFN.TO",
+   "sector": "Staples",
+   "ticker": "XST.TO",
    "call": "Market weight",
    "score": 0,
-   "momentum3m": -3.3,
-   "momentum6m": 5.4,
-   "rationale": "Cycle-neutral in the mid cycle; mixed relative momentum."
+   "momentum3m": 11.8,
+   "momentum6m": 6.5,
+   "rationale": "Historically lags in the mid cycle; beating its benchmark over 3 and 6 months."
+  },
+  {
+   "market": "CA",
+   "sector": "Utilities",
+   "ticker": "XUT.TO",
+   "call": "Market weight",
+   "score": 0,
+   "momentum3m": 14,
+   "momentum6m": 4.8,
+   "rationale": "Historically lags in the mid cycle; beating its benchmark over 3 and 6 months."
   },
   {
    "market": "CA",
@@ -62,39 +82,9 @@
    "ticker": "XMA.TO",
    "call": "Underweight",
    "score": -1,
-   "momentum3m": -1.5,
-   "momentum6m": -17,
+   "momentum3m": -15.9,
+   "momentum6m": -15.7,
    "rationale": "Cycle-neutral in the mid cycle; trailing its benchmark over 3 and 6 months."
-  },
-  {
-   "market": "CA",
-   "sector": "Staples",
-   "ticker": "XST.TO",
-   "call": "Underweight",
-   "score": -2,
-   "momentum3m": -3.2,
-   "momentum6m": -2.4,
-   "rationale": "Historically lags in the mid cycle; trailing its benchmark over 3 and 6 months."
-  },
-  {
-   "market": "CA",
-   "sector": "Utilities",
-   "ticker": "XUT.TO",
-   "call": "Underweight",
-   "score": -2,
-   "momentum3m": -5.9,
-   "momentum6m": -5.3,
-   "rationale": "Historically lags in the mid cycle; trailing its benchmark over 3 and 6 months."
-  },
-  {
-   "market": "US",
-   "sector": "Tech",
-   "ticker": "XLK",
-   "call": "Overweight",
-   "score": 2,
-   "momentum3m": 1.1,
-   "momentum6m": 7.1,
-   "rationale": "Historically favoured in the mid cycle; beating its benchmark over 3 and 6 months."
   },
   {
    "market": "US",
@@ -102,8 +92,18 @@
    "ticker": "XLE",
    "call": "Overweight",
    "score": 1,
-   "momentum3m": 16.9,
-   "momentum6m": 13.2,
+   "momentum3m": 2.1,
+   "momentum6m": 14.6,
+   "rationale": "Cycle-neutral in the mid cycle; beating its benchmark over 3 and 6 months."
+  },
+  {
+   "market": "US",
+   "sector": "Financials",
+   "ticker": "XLF",
+   "call": "Overweight",
+   "score": 1,
+   "momentum3m": 3.1,
+   "momentum6m": 13.7,
    "rationale": "Cycle-neutral in the mid cycle; beating its benchmark over 3 and 6 months."
   },
   {
@@ -112,19 +112,19 @@
    "ticker": "XLV",
    "call": "Overweight",
    "score": 1,
-   "momentum3m": 12.8,
-   "momentum6m": 22,
+   "momentum3m": 12.1,
+   "momentum6m": 26.3,
    "rationale": "Cycle-neutral in the mid cycle; beating its benchmark over 3 and 6 months."
   },
   {
    "market": "US",
-   "sector": "Financials",
-   "ticker": "XLF",
-   "call": "Market weight",
-   "score": 0,
-   "momentum3m": -1.8,
-   "momentum6m": 3.5,
-   "rationale": "Cycle-neutral in the mid cycle; mixed relative momentum."
+   "sector": "Materials",
+   "ticker": "XLB",
+   "call": "Overweight",
+   "score": 1,
+   "momentum3m": 3.1,
+   "momentum6m": 4.8,
+   "rationale": "Cycle-neutral in the mid cycle; beating its benchmark over 3 and 6 months."
   },
   {
    "market": "US",
@@ -132,19 +132,9 @@
    "ticker": "XLI",
    "call": "Market weight",
    "score": 0,
-   "momentum3m": -8.1,
-   "momentum6m": -9.3,
+   "momentum3m": -0.2,
+   "momentum6m": -0.4,
    "rationale": "Historically favoured in the mid cycle; trailing its benchmark over 3 and 6 months."
-  },
-  {
-   "market": "US",
-   "sector": "Materials",
-   "ticker": "XLB",
-   "call": "Market weight",
-   "score": 0,
-   "momentum3m": 3.6,
-   "momentum6m": -2.4,
-   "rationale": "Cycle-neutral in the mid cycle; mixed relative momentum."
   },
   {
    "market": "US",
@@ -152,19 +142,29 @@
    "ticker": "XLP",
    "call": "Market weight",
    "score": 0,
-   "momentum3m": 4.4,
-   "momentum6m": 1.8,
+   "momentum3m": 12.2,
+   "momentum6m": 14.1,
    "rationale": "Historically lags in the mid cycle; beating its benchmark over 3 and 6 months."
+  },
+  {
+   "market": "US",
+   "sector": "Tech",
+   "ticker": "XLK",
+   "call": "Market weight",
+   "score": 0,
+   "momentum3m": -8.9,
+   "momentum6m": -12.4,
+   "rationale": "Historically favoured in the mid cycle; trailing its benchmark over 3 and 6 months."
   },
   {
    "market": "US",
    "sector": "Utilities",
    "ticker": "XLU",
-   "call": "Underweight",
-   "score": -2,
-   "momentum3m": -2.8,
-   "momentum6m": -11.7,
-   "rationale": "Historically lags in the mid cycle; trailing its benchmark over 3 and 6 months."
+   "call": "Market weight",
+   "score": 0,
+   "momentum3m": 8.1,
+   "momentum6m": 2,
+   "rationale": "Historically lags in the mid cycle; beating its benchmark over 3 and 6 months."
   }
  ],
  "alerts": [
@@ -178,7 +178,7 @@
    "id": "stagflation",
    "severity": "high",
    "title": "Stagflation signal",
-   "detail": "Copper fell 15.4% over the past month while the U.S. 10-year yield rose +0.14 pts: weaker growth with sticky inflation expectations."
+   "detail": "Copper fell 13.6% over the past month while the U.S. 10-year yield rose +0.14 pts: weaker growth with sticky inflation expectations."
   },
   {
    "id": "real-wages",
@@ -196,7 +196,7 @@
    "id": "credit",
    "severity": "medium",
    "title": "Credit spreads widening",
-   "detail": "Corporate spreads are up +0.76 pts in three months to 3.46 points: lenders are pricing more default risk."
+   "detail": "Corporate spreads are up +0.77 pts in three months to 3.48 points: lenders are pricing more default risk."
   },
   {
    "id": "sentiment",
