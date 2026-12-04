@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T16:17:16.025Z",
+ "generated_at": "2026-12-04T21:49:13.549Z",
  "generated_by": "rules",
- "data_as_of": "2026-12-03T16:17:01+00:00",
+ "data_as_of": "2026-12-04T21:49:00+00:00",
  "executive_summary": "Leading indicators place Canada in the mid cycle and the U.S. in the mid cycle. Inflation: supply-driven (energy). Headline CPI is 3.1% (Oct 2026). Policy: wide divergence between the Bank of Canada and the Fed. Recession risk: low near-term risk. Top risk: energy price shock.",
  "personas": {
   "household": {
@@ -178,7 +178,7 @@
    "id": "real-wages",
    "severity": "medium",
    "title": "Real wages falling in both countries",
-   "detail": "Pay is trailing prices: real wage growth is −0.8% in Canada and −0.6% in the U.S. (Oct 2026), a drag on consumer spending."
+   "detail": "Pay is trailing prices: real wage growth is −0.8% in Canada and −0.5% in the U.S. (Oct 2026), a drag on consumer spending."
   },
   {
    "id": "inflation",
@@ -190,7 +190,7 @@
    "id": "credit",
    "severity": "medium",
    "title": "Credit spreads widening",
-   "detail": "Corporate spreads are up +0.74 pts in three months to 3.50 points: lenders are pricing more default risk."
+   "detail": "Corporate spreads are up +0.73 pts in three months to 3.49 points: lenders are pricing more default risk."
   },
   {
    "id": "sentiment",
