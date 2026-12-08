@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T21:49:13.549Z",
+ "generated_at": "2026-12-08T03:21:06.593Z",
  "generated_by": "rules",
- "data_as_of": "2026-12-04T21:49:00+00:00",
+ "data_as_of": "2026-12-08T03:20:54+00:00",
  "executive_summary": "Leading indicators place Canada in the mid cycle and the U.S. in the mid cycle. Inflation: supply-driven (energy). Headline CPI is 3.1% (Oct 2026). Policy: wide divergence between the Bank of Canada and the Fed. Recession risk: low near-term risk. Top risk: energy price shock.",
  "personas": {
   "household": {
@@ -190,7 +190,7 @@
    "id": "credit",
    "severity": "medium",
    "title": "Credit spreads widening",
-   "detail": "Corporate spreads are up +0.73 pts in three months to 3.49 points: lenders are pricing more default risk."
+   "detail": "Corporate spreads are up +0.75 pts in three months to 3.50 points: lenders are pricing more default risk."
   },
   {
    "id": "sentiment",
