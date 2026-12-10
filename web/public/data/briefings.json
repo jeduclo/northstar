@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T00:33:01.267Z",
+ "generated_at": "2026-12-10T04:53:52.320Z",
  "generated_by": "rules",
- "data_as_of": "2026-12-09T00:32:43+00:00",
+ "data_as_of": "2026-12-10T04:53:34+00:00",
  "executive_summary": "Leading indicators place Canada in the mid cycle and the U.S. in the mid cycle. Inflation: supply-driven (energy). Headline CPI is 3.1% (Oct 2026). Policy: wide divergence between the Bank of Canada and the Fed. Recession risk: low near-term risk. Top risk: energy price shock.",
  "personas": {
   "household": {
@@ -75,16 +75,6 @@
    "momentum3m": 14,
    "momentum6m": 4.8,
    "rationale": "Historically lags in the mid cycle; beating its benchmark over 3 and 6 months."
-  },
-  {
-   "market": "CA",
-   "sector": "Materials",
-   "ticker": "XMA.TO",
-   "call": "Underweight",
-   "score": -1,
-   "momentum3m": -15.9,
-   "momentum6m": -15.7,
-   "rationale": "Cycle-neutral in the mid cycle; trailing its benchmark over 3 and 6 months."
   },
   {
    "market": "US",
@@ -172,7 +162,7 @@
    "id": "oil-shock",
    "severity": "medium",
    "title": "Energy price shock",
-   "detail": "Oil is +50% from a year ago (Dec 2026), feeding headline inflation and squeezing energy importers while lifting Canada's terms of trade."
+   "detail": "Oil is +47% from a year ago (Dec 2026), feeding headline inflation and squeezing energy importers while lifting Canada's terms of trade."
   },
   {
    "id": "real-wages",
@@ -190,7 +180,7 @@
    "id": "credit",
    "severity": "medium",
    "title": "Credit spreads widening",
-   "detail": "Corporate spreads are up +0.77 pts in three months to 3.53 points: lenders are pricing more default risk."
+   "detail": "Corporate spreads are up +0.79 pts in three months to 3.54 points: lenders are pricing more default risk."
   },
   {
    "id": "sentiment",
