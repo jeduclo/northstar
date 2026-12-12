@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T04:53:52.320Z",
+ "generated_at": "2026-12-12T06:55:27.617Z",
  "generated_by": "rules",
- "data_as_of": "2026-12-10T04:53:34+00:00",
+ "data_as_of": "2026-12-12T06:55:13+00:00",
  "executive_summary": "Leading indicators place Canada in the mid cycle and the U.S. in the mid cycle. Inflation: supply-driven (energy). Headline CPI is 3.1% (Oct 2026). Policy: wide divergence between the Bank of Canada and the Fed. Recession risk: low near-term risk. Top risk: energy price shock.",
  "personas": {
   "household": {
@@ -75,6 +75,16 @@
    "momentum3m": 14,
    "momentum6m": 4.8,
    "rationale": "Historically lags in the mid cycle; beating its benchmark over 3 and 6 months."
+  },
+  {
+   "market": "CA",
+   "sector": "Materials",
+   "ticker": "XMA.TO",
+   "call": "Underweight",
+   "score": -1,
+   "momentum3m": -15.9,
+   "momentum6m": -15.7,
+   "rationale": "Cycle-neutral in the mid cycle; trailing its benchmark over 3 and 6 months."
   },
   {
    "market": "US",
@@ -168,19 +178,19 @@
    "id": "real-wages",
    "severity": "medium",
    "title": "Real wages falling in both countries",
-   "detail": "Pay is trailing prices: real wage growth is −0.8% in Canada and −0.5% in the U.S. (Oct 2026), a drag on consumer spending."
+   "detail": "Pay is trailing prices: real wage growth is −0.8% in Canada and −0.8% in the U.S. (Oct 2026), a drag on consumer spending."
   },
   {
    "id": "inflation",
    "severity": "medium",
    "title": "Inflation above target",
-   "detail": "Headline CPI is 4.1% in the U.S. and 3.1% in Canada, against 2% targets."
+   "detail": "Headline CPI is 3.7% in the U.S. and 3.1% in Canada, against 2% targets."
   },
   {
    "id": "credit",
    "severity": "medium",
    "title": "Credit spreads widening",
-   "detail": "Corporate spreads are up +0.79 pts in three months to 3.54 points: lenders are pricing more default risk."
+   "detail": "Corporate spreads are up +0.83 pts in three months to 3.58 points: lenders are pricing more default risk."
   },
   {
    "id": "sentiment",
