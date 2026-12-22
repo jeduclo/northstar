@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T21:57:03.976Z",
+ "generated_at": "2026-12-22T20:12:07.398Z",
  "generated_by": "rules",
- "data_as_of": "2026-12-21T21:56:54+00:00",
+ "data_as_of": "2026-12-22T20:11:57+00:00",
  "executive_summary": "Leading indicators place Canada in the late cycle and the U.S. in the mid cycle. Inflation: supply-driven (energy). Headline CPI is 2.4% (Nov 2026). Policy: wide divergence between the Bank of Canada and the Fed. Recession risk: low near-term risk. Top risk: energy price shock.",
  "personas": {
   "household": {
@@ -28,53 +28,53 @@
  "sectors": [
   {
    "market": "CA",
+   "sector": "Staples",
+   "ticker": "XST.TO",
+   "call": "Overweight",
+   "score": 2,
+   "momentum3m": 11.8,
+   "momentum6m": 6.5,
+   "rationale": "Historically favoured in the late cycle; beating its benchmark over 3 and 6 months."
+  },
+  {
+   "market": "CA",
    "sector": "Energy",
    "ticker": "XEG.TO",
    "call": "Overweight",
    "score": 1,
-   "momentum3m": null,
-   "momentum6m": null,
-   "rationale": "Historically favoured in the late cycle; mixed relative momentum."
-  },
-  {
-   "market": "CA",
-   "sector": "Materials",
-   "ticker": "XMA.TO",
-   "call": "Overweight",
-   "score": 1,
-   "momentum3m": null,
-   "momentum6m": null,
-   "rationale": "Historically favoured in the late cycle; mixed relative momentum."
-  },
-  {
-   "market": "CA",
-   "sector": "Staples",
-   "ticker": "XST.TO",
-   "call": "Overweight",
-   "score": 1,
-   "momentum3m": null,
-   "momentum6m": null,
+   "momentum3m": -0.6,
+   "momentum6m": 3,
    "rationale": "Historically favoured in the late cycle; mixed relative momentum."
   },
   {
    "market": "CA",
    "sector": "Financials",
    "ticker": "XFN.TO",
-   "call": "Market weight",
-   "score": 0,
-   "momentum3m": null,
-   "momentum6m": null,
-   "rationale": "Cycle-neutral in the late cycle; mixed relative momentum."
+   "call": "Overweight",
+   "score": 1,
+   "momentum3m": 1,
+   "momentum6m": 2,
+   "rationale": "Cycle-neutral in the late cycle; beating its benchmark over 3 and 6 months."
   },
   {
    "market": "CA",
    "sector": "Utilities",
    "ticker": "XUT.TO",
+   "call": "Overweight",
+   "score": 1,
+   "momentum3m": 14,
+   "momentum6m": 4.8,
+   "rationale": "Cycle-neutral in the late cycle; beating its benchmark over 3 and 6 months."
+  },
+  {
+   "market": "CA",
+   "sector": "Materials",
+   "ticker": "XMA.TO",
    "call": "Market weight",
    "score": 0,
-   "momentum3m": null,
-   "momentum6m": null,
-   "rationale": "Cycle-neutral in the late cycle; mixed relative momentum."
+   "momentum3m": -15.9,
+   "momentum6m": -15.7,
+   "rationale": "Historically favoured in the late cycle; trailing its benchmark over 3 and 6 months."
   },
   {
    "market": "CA",
@@ -82,8 +82,8 @@
    "ticker": "XIT.TO",
    "call": "Underweight",
    "score": -1,
-   "momentum3m": null,
-   "momentum6m": null,
+   "momentum3m": 0.5,
+   "momentum6m": -0.2,
    "rationale": "Historically lags in the late cycle; mixed relative momentum."
   },
   {
@@ -184,7 +184,7 @@
    "id": "credit",
    "severity": "medium",
    "title": "Credit spreads widening",
-   "detail": "Corporate spreads are up +0.92 pts in three months to 3.68 points: lenders are pricing more default risk."
+   "detail": "Corporate spreads are up +0.91 pts in three months to 3.67 points: lenders are pricing more default risk."
   },
   {
    "id": "sentiment",
