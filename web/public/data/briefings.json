@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T21:04:09.175Z",
+ "generated_at": "2026-12-30T20:32:52.601Z",
  "generated_by": "rules",
- "data_as_of": "2026-12-29T21:03:58+00:00",
+ "data_as_of": "2026-12-30T20:32:43+00:00",
  "executive_summary": "Leading indicators place Canada in the late cycle and the U.S. in the mid cycle. Inflation: supply-driven (energy). Headline CPI is 2.4% (Nov 2026). Policy: wide divergence between the Bank of Canada and the Fed. Recession risk: low near-term risk. Top risk: energy price shock.",
  "personas": {
   "household": {
@@ -26,6 +26,16 @@
   }
  },
  "sectors": [
+  {
+   "market": "CA",
+   "sector": "Staples",
+   "ticker": "XST.TO",
+   "call": "Overweight",
+   "score": 2,
+   "momentum3m": 11.8,
+   "momentum6m": 6.5,
+   "rationale": "Historically favoured in the late cycle; beating its benchmark over 3 and 6 months."
+  },
   {
    "market": "CA",
    "sector": "Energy",
@@ -174,7 +184,7 @@
    "id": "credit",
    "severity": "medium",
    "title": "Credit spreads widening",
-   "detail": "Corporate spreads are up +0.89 pts in three months to 3.64 points: lenders are pricing more default risk."
+   "detail": "Corporate spreads are up +0.88 pts in three months to 3.64 points: lenders are pricing more default risk."
   },
   {
    "id": "sentiment",
